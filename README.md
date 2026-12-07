@@ -90,10 +90,10 @@ Mọi phản hồi đều được bọc theo chuẩn `vn.iotstar.model.Response
 ## 5. Hình ảnh minh chứng kết quả chạy thực tế
 
 ### 5.1. Giao diện Swagger 3 (`/swagger-ui/index.html`)
-![Swagger UI](images/swagger-ui.png)
+<img width="1915" height="1095" alt="image" src="https://github.com/user-attachments/assets/edfe8c1e-9dca-4548-aa8d-9ae9f4045b7b" />
 
 ### 5.2. Thêm mới Category (`POST /api/category/addCategory`)
-![Add Category](images/add-category.png)
+<img width="1917" height="1085" alt="image" src="https://github.com/user-attachments/assets/2b5f175d-336a-40ec-9150-f5fed5f707e2" />
 
 ### 5.3. Lấy danh sách / Chi tiết Category & Hiển thị ảnh trực tiếp
 ![Get Category](images/get-category.png)
