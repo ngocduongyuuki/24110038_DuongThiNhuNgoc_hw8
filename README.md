@@ -94,14 +94,3 @@ Mọi phản hồi đều được bọc theo chuẩn `vn.iotstar.model.Response
 
 ### 5.2. Thêm mới Category (`POST /api/category/addCategory`)
 <img width="1917" height="1085" alt="image" src="https://github.com/user-attachments/assets/2b5f175d-336a-40ec-9150-f5fed5f707e2" />
-
-### 5.3. Lấy danh sách / Chi tiết Category & Hiển thị ảnh trực tiếp
-![Get Category](images/get-category.png)
-![View Image](images/view-image.png)
-
-### 5.4. Cập nhật & Xóa Category (`PUT /updateCategory`, `DELETE /deleteCategory`)
-![Update Category](images/update-category.png)
-![Delete Category](images/delete-category.png)
-
-### 5.5. Giao diện AJAX CRUD Category & Product *(Đang cập nhật ở Giai đoạn 2)*
-![AJAX CRUD](images/ajax-crud.png)
